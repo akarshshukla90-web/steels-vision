@@ -42,28 +42,28 @@ export default function FloatingNav() {
     <header className="fixed top-3 sm:top-5 left-0 right-0 z-50 flex justify-center px-3 pointer-events-none">
       {/* Floating Dynamic Island Container */}
       <div
-        className={`pointer-events-auto transition-all duration-300 ease-out flex items-center justify-between border border-[#2A3241] backdrop-blur-2xl bg-[#0F131C]/92 shadow-2xl shadow-black/80 ${
+        className={`pointer-events-auto transition-all duration-200 ease-out flex items-center justify-between border border-[#232B3A] backdrop-blur-xl bg-[#0F131C]/95 ${
           isScrolled
-            ? "w-full max-w-4xl py-2 px-4 rounded-full"
-            : "w-full max-w-6xl py-2.5 px-5 rounded-2xl sm:rounded-full"
+            ? "w-full max-w-4xl py-2 px-4 rounded-xl"
+            : "w-full max-w-6xl py-2.5 px-5 rounded-xl"
         }`}
       >
         {/* Brand Pill */}
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-[#F97316] to-orange-800 flex items-center justify-center text-white font-black font-mono text-sm shadow-lg shadow-orange-500/25 group-hover:scale-105 transition-transform">
+          <div className="h-9 w-9 rounded-lg bg-[#F97316] flex items-center justify-center text-white font-black font-mono text-sm transition-colors group-hover:bg-orange-600">
             SV
           </div>
           <div>
             <div className="flex items-center gap-1.5">
-              <span className="text-sm font-black tracking-tight text-white group-hover:text-amber-400 transition-colors">
+              <span className="text-sm font-black tracking-tight text-white group-hover:text-[#F97316] transition-colors">
                 STEELS VISION
               </span>
-              <span className="hidden sm:inline text-[9px] font-mono px-1 py-0.2 rounded bg-white/10 text-slate-300">
+              <span className="hidden sm:inline text-xs font-mono px-1.5 py-0.5 rounded-md bg-[#161B26] text-slate-300 border border-[#232B3A]">
                 GLOBAL
               </span>
             </div>
             {!isScrolled && (
-              <p className="hidden md:block text-[9px] font-mono text-slate-400 tracking-wider uppercase">
+              <p className="hidden md:block text-xs font-mono text-slate-400 tracking-wider uppercase">
                 ISO 9001 / 14001 / 45001 &bull; 25+ Yrs
               </p>
             )}

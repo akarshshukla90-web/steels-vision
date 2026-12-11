@@ -64,17 +64,17 @@ export default function HomePage() {
             supplying EPC contractors, oil &amp; gas refineries, and power generation plants.
           </p>
 
-          {/* 4 Pillars of Excellence from Brochure Page 1 */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          {/* 4 Pillars of Excellence — Editorial Spec Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-[#232B3A]">
             {[
               { title: "Reliable Supply", subtitle: "Bulk Stock Ready" },
               { title: "Consistent Quality", subtitle: "100% PMI Tested" },
               { title: "Global Standards", subtitle: "ASTM / ASME / DIN" },
               { title: "Cost Efficiency", subtitle: "Direct Mill Tier-1" },
             ].map((p, i) => (
-              <div key={i} className="p-3 rounded-xl bg-[#0F131C] border border-[#2A3241] space-y-0.5">
+              <div key={i} className="space-y-1">
                 <div className="text-xs font-bold text-white">{p.title}</div>
-                <div className="text-[10px] font-mono text-slate-400">{p.subtitle}</div>
+                <div className="text-xs font-mono text-slate-400">{p.subtitle}</div>
               </div>
             ))}
           </div>

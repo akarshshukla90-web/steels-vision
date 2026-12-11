@@ -20,16 +20,16 @@ export default function TrustMatrix() {
     <section className="w-full py-16 space-y-12">
       {/* Section Header */}
       <div className="text-center max-w-3xl mx-auto space-y-3">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-orange-500/10 border border-orange-500/20 text-[#F97316] text-xs font-mono uppercase tracking-wider font-bold">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#0F131C] border border-[#232B3A] text-[#F97316] text-xs font-mono uppercase tracking-wider font-bold">
           <Award className="h-3.5 w-3.5" />
-          <span>Global Compliance & Trust Assurance</span>
+          <span>ISO &amp; Third-Party Inspection Standards</span>
         </div>
         <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
           Built For Performance. Delivered With Trust.
         </h2>
         <p className="text-sm sm:text-base text-slate-400">
-          Over 25 years of metallurgical export leadership backed by multi-standard ISO accreditations and
-          unconditional acceptance by global engineering inspection bodies.
+          25+ years of metallurgical export supply backed by ISO accreditations and
+          witness inspection acceptance by international engineering bodies.
         </p>
       </div>
 
@@ -38,14 +38,13 @@ export default function TrustMatrix() {
         {COMPANY_INFO.certifications.slice(0, 3).map((cert) => (
           <div
             key={cert.code}
-            className="glass-panel p-6 rounded-2xl border border-[#2A3241] hover:border-orange-500/40 transition-all group relative overflow-hidden"
+            className="bg-[#0F131C] p-6 rounded-xl border border-[#232B3A] hover:border-slate-600 transition-colors"
           >
-            <div className="absolute top-0 right-0 w-24 h-24 bg-orange-500/5 rounded-full blur-2xl group-hover:bg-orange-500/15 transition-all" />
             <div className="flex items-center justify-between mb-4">
-              <span className="px-3 py-1 rounded-md text-xs font-bold font-mono bg-orange-500/15 text-[#F97316] border border-orange-500/30">
+              <span className="px-3 py-1 rounded-md text-xs font-bold font-mono bg-[#161B26] text-[#F97316] border border-[#232B3A]">
                 {cert.code}
               </span>
-              <BadgeCheck className="h-5 w-5 text-emerald-400" />
+              <BadgeCheck className="h-5 w-5 text-slate-400" />
             </div>
             <h3 className="text-base font-bold text-white mb-2">{cert.title}</h3>
             <p className="text-xs text-slate-400 leading-relaxed">{cert.description}</p>
@@ -53,19 +52,19 @@ export default function TrustMatrix() {
         ))}
       </div>
 
-      {/* Third Party Inspection Agencies Carousel / Grid */}
-      <div className="glass-panel p-6 sm:p-8 rounded-2xl border border-[#2A3241] space-y-6">
+      {/* Third Party Inspection Agencies */}
+      <div className="bg-[#0F131C] p-6 sm:p-8 rounded-xl border border-[#232B3A] space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <h3 className="text-lg font-bold text-white flex items-center gap-2">
-              <SearchCheck className="h-5 w-5 text-cyan-400" />
+              <SearchCheck className="h-5 w-5 text-[#F97316]" />
               Third-Party Inspection (TPI) Agency Acceptance
             </h3>
             <p className="text-xs text-slate-400 mt-0.5">
-              Approved vendor list & regular 100% witness inspection arrangement for international projects
+              Approved vendor list &amp; 100% witness inspection arrangement for international projects
             </p>
           </div>
-          <span className="text-xs font-mono text-cyan-400 bg-cyan-500/10 px-3 py-1 rounded-full border border-cyan-500/20">
+          <span className="text-xs font-mono text-[#F97316] bg-[#161B26] px-3 py-1 rounded-md border border-[#232B3A]">
             EN 10204 3.2 WITNESS READY
           </span>
         </div>
@@ -74,9 +73,9 @@ export default function TrustMatrix() {
           {COMPANY_INFO.inspectionAgencies.map((agency) => (
             <div
               key={agency.name}
-              className="p-3 rounded-xl bg-[#0F131C] border border-[#2A3241] hover:border-cyan-400/40 text-center transition-all group"
+              className="p-3 rounded-lg bg-[#161B26] border border-[#232B3A] hover:border-slate-600 text-center transition-colors"
             >
-              <div className="text-xs font-bold text-slate-200 group-hover:text-cyan-300 transition-colors">
+              <div className="text-xs font-bold text-slate-200">
                 {agency.name}
               </div>
               <div className="text-[10px] font-mono text-slate-500 mt-1">{agency.country}</div>

@@ -70,7 +70,7 @@ export default function RootLayout({
             <RFQProvider>
               <RemotionBackground />
               <FloatingNav />
-              <main className="flex-1 industrial-grid pt-18 sm:pt-24 relative z-0">{children}</main>
+              <main className="flex-1 industrial-grid pt-24 sm:pt-28 relative z-0">{children}</main>
               <Footer />
               <RFQModal />
               <BrandReelModal />

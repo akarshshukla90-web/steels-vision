@@ -41,11 +41,11 @@ export default function HomePage() {
         {/* Left Column: Industrial Luxury Proposition */}
         <div className="w-full lg:w-1/2 space-y-6 text-left">
           {/* ISO Compliance Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0F131C] border border-[#2A3241] text-xs font-mono text-slate-300 backdrop-blur-md">
-            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#0F131C] border border-[#2A3241] text-xs font-mono text-slate-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
             <span className="text-white font-semibold">ISO 9001 / 14001 / 45001</span>
             <span className="text-slate-500">•</span>
-            <span className="text-amber-400">25+ Yrs Metallurgy</span>
+            <span className="text-[#F97316]">25+ Yrs Metallurgy</span>
           </div>
 
           {/* Headline & Slogans from Official Brochure */}
@@ -60,8 +60,8 @@ export default function HomePage() {
           </div>
 
           <p className="text-sm sm:text-base text-slate-400 leading-relaxed max-w-xl">
-            Global manufacturer, supplier, and stockist of premier Ferrous and Non-Ferrous metals from India.
-            Engineered for international EPC contractors, oil &amp; gas refineries, and heavy power generation projects.
+            ISO-certified manufacturer, supplier, and stockist of Ferrous and Non-Ferrous metals in India,
+            supplying EPC contractors, oil &amp; gas refineries, and power generation plants.
           </p>
 
           {/* 4 Pillars of Excellence from Brochure Page 1 */}
@@ -83,7 +83,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-center gap-4 pt-4">
             <button
               onClick={openRFQModal}
-              className="min-h-[48px] px-7 py-3.5 rounded-full bg-[#F97316] hover:bg-orange-600 text-white font-bold text-xs sm:text-sm font-mono uppercase tracking-wider shadow-2xl shadow-orange-500/30 hover:shadow-orange-500/50 transition-all flex items-center gap-2.5 group active:scale-95"
+              className="min-h-[48px] px-7 py-3.5 rounded-lg bg-[#F97316] hover:bg-orange-600 text-white font-bold text-xs sm:text-sm font-mono uppercase tracking-wider transition-colors flex items-center gap-2.5 group active:scale-95"
             >
               <FileText className="h-4 w-4" />
               <span>Launch International RFQ Basket</span>
@@ -92,9 +92,9 @@ export default function HomePage() {
 
             <a
               href="#calculator-section"
-              className="min-h-[48px] px-6 py-3.5 rounded-full bg-[#0F131C] hover:bg-[#12161F] text-slate-200 hover:text-white border border-[#2A3241] text-xs sm:text-sm font-mono flex items-center gap-2 transition-all backdrop-blur-xl active:scale-95"
+              className="min-h-[48px] px-6 py-3.5 rounded-lg bg-[#0F131C] hover:bg-[#12161F] text-slate-200 hover:text-white border border-[#2A3241] text-xs sm:text-sm font-mono flex items-center gap-2 transition-colors active:scale-95"
             >
-              <Calculator className="h-4 w-4 text-cyan-400" />
+              <Calculator className="h-4 w-4 text-[#F97316]" />
               <span>Weight Calculator</span>
             </a>
           </div>
@@ -116,7 +116,7 @@ export default function HomePage() {
 
         {/* Right Column: 3D Interactive WebGL Metal Component Showcase */}
         <div className="w-full lg:w-1/2 relative">
-          <div className="relative w-full rounded-2xl p-1 bg-gradient-to-b from-[#2A3241] via-[#0F131C] to-orange-500/20 shadow-2xl">
+          <div className="relative w-full rounded-xl p-1 bg-[#0F131C] border border-[#2A3241]">
             <MetalHeroScene />
           </div>
         </div>

@@ -43,61 +43,33 @@
   background: #F97316;
 }
 
-/* Authentic Milled Titanium & Industrial Glassmorphism Panels */
+/* Solid Milled Titanium Surfaces (Anti-Slop: matte surfaces, no excessive glass/glow) */
 .glass-panel {
-  background: linear-gradient(180deg, rgba(18, 22, 31, 0.88) 0%, rgba(15, 19, 28, 0.94) 100%);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: #0F131C;
   border: 1px solid #2A3241;
-  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .glass-panel-subtle {
-  background: rgba(18, 22, 31, 0.6);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(42, 50, 65, 0.6);
+  background: #0F131C;
+  border: 1px solid rgba(42, 50, 65, 0.7);
 }
 
 .glass-panel-accent {
-  background: linear-gradient(135deg, rgba(249, 115, 22, 0.1) 0%, rgba(18, 22, 31, 0.85) 100%);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(249, 115, 22, 0.35);
+  background: #12161F;
+  border: 1px solid rgba(249, 115, 22, 0.45);
 }
 
-/* Heavy Industrial Volumetric Rim Panels */
+/* Precision Industrial Card */
 .volumetric-rim-card {
   position: relative;
-  background: linear-gradient(180deg, rgba(18, 22, 31, 0.82) 0%, rgba(15, 19, 28, 0.90) 100%);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: #0F131C;
   border: 1px solid #2A3241;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.volumetric-rim-card::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.3) 0%, transparent 45%, rgba(249, 115, 22, 0.25) 100%);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  pointer-events: none;
-  opacity: 0.65;
-  transition: opacity 0.3s ease;
-}
-
-.volumetric-rim-card:hover::before {
-  opacity: 1;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .volumetric-rim-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(56, 189, 248, 0.4);
+  transform: translateY(-1px);
+  border-color: #475569;
   box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.9), 0 0 35px -5px rgba(249, 115, 22, 0.15);
 }
 
